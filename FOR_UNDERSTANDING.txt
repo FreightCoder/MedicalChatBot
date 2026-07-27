@@ -1,0 +1,34 @@
+app.py
+   │
+   ├── imports helper.py
+   ├── imports prompt.py
+   │
+   ▼
+helper.py
+   │
+   ├── Loads PDF
+   ├── Creates embeddings
+   └── Connects to Pinecone
+   │
+   ▼
+prompt.py
+   │
+   └── Supplies prompt template
+   │
+   ▼
+LLM (OpenAI/Llama)
+   │
+   ▼
+Response sent back through Flask
+
+research/
+   └── Used only for experimentation
+
+.env
+   └── Stores API keys and secrets
+
+requirements.txt
+   └── Installs project dependencies
+
+setup.py
+   └── Makes the project installable with `pip install -e .`
