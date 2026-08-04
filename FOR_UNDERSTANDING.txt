@@ -32,3 +32,5 @@ requirements.txt
 
 setup.py
    └── Makes the project installable with `pip install -e .`
+
+   
